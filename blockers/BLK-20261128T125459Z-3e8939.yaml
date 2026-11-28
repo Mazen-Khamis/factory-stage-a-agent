@@ -1,0 +1,13 @@
+schema: factory/blocker/1
+id: BLK-20261128T125459Z-3e8939
+created: '2026-11-28T12:54:59Z'
+by: factory
+reason:
+  code: time_limit
+  text: The run ended at its time limit of 1 minutes.
+affects:
+  task: TASK-0002
+  run: RUN-20261128T125233Z-c59926
+event:
+  kind: run_ended
+  ref: RUN-20261128T125233Z-c59926
