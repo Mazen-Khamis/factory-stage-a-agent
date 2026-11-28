@@ -1,0 +1,61 @@
+schema: factory/run/1
+id: RUN-20261128T124038Z-8b3a2e
+created: '2026-11-28T12:42:14Z'
+by: factory
+work_order: WO-20261128T124038Z-ae58e9
+started: '2026-11-28T12:40:51Z'
+ended: '2026-11-28T12:41:32Z'
+outcome: completed
+reason:
+  code: none
+  text: ''
+provenance:
+  adapter:
+    name: claude-code
+    version: '1'
+  agent:
+    name: Claude Code
+    version: 2.1.330
+  provider: anthropic
+  credential: CRED-agent-1
+  credential_expires_at: not reported
+  model_requested: claude-haiku-5-5
+  model_reported: claude-haiku-5-5
+  parameters:
+    max_turns: 10
+    allowed_tools:
+    - Read
+    - Edit
+    - Write
+    - Glob
+    - Grep
+    restricted: true
+    permission_prompts: none
+  usage:
+    billing: subscription
+    source: reported by Claude Code in the job
+    models:
+      claude-haiku-5-5:
+        input: 6
+        output: 388
+        cache_creation: 0
+        cache_read: 18753
+    tokens:
+      input: 6
+      output: 388
+      cache_creation: 0
+      cache_read: 18753
+    estimated_cost_usd: 0.00038213000000000006
+    billed_cost_usd: null
+    turns: 3
+  report: ok
+  terminal_reason: completed
+  session: e27cad05-96b5-40aa-a3ed-2a8fb1de8306
+  platform_run:
+    id: '46145861980'
+    url: https://github.com/Mazen-Khamis/factory-stage-a-agent/actions/runs/46145861980
+package:
+  sha256: 5edb06511a8a3ff910fd26fa567d12461a95c5a02a0f13223e7bc8be6acb0adf
+  files:
+  - src/hello/__init__.py
+implementation_commit: 316c3d32df40510a7d08b3b5520490a52d168f4a
