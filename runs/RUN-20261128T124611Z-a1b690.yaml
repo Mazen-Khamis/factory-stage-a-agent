@@ -1,0 +1,42 @@
+schema: factory/run/1
+id: RUN-20261128T124611Z-a1b690
+created: '2026-11-28T12:47:04Z'
+by: factory
+work_order: WO-20261128T124611Z-2dc0b9
+started: not started
+ended: '2026-11-28T12:46:36Z'
+outcome: failed
+reason:
+  code: start_failed
+  text: The platform refused to start the run.
+provenance:
+  adapter:
+    name: claude-code
+    version: '1'
+  agent:
+    name: Claude Code
+    version: not reported
+  provider: anthropic
+  credential: CRED-not-the-access-of-this-repository-999
+  credential_expires_at: not reported
+  model_requested: claude-haiku-5-5
+  model_reported: not reported
+  parameters:
+    max_turns: 200
+    allowed_tools:
+    - Read
+    - Edit
+    - Write
+    - Glob
+    - Grep
+    restricted: true
+    permission_prompts: none
+  usage: not reported
+  report: ok
+  terminal_reason: not reported
+  session: not reported
+  platform_run:
+    id: '46146305334'
+    url: https://github.com/Mazen-Khamis/factory-stage-a-agent/actions/runs/46146305334
+package: none
+implementation_commit: none
