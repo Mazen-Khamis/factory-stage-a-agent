@@ -1,0 +1,58 @@
+schema: factory/run/1
+id: RUN-20261128T125013Z-1cc3a4
+created: '2026-11-28T12:51:12Z'
+by: factory
+work_order: WO-20261128T125013Z-19db33
+started: '2026-11-28T12:50:30Z'
+ended: '2026-11-28T12:50:49Z'
+outcome: failed
+reason:
+  code: turn_limit
+  text: The run ended at its turn limit of 1 turns.
+provenance:
+  adapter:
+    name: claude-code
+    version: '1'
+  agent:
+    name: Claude Code
+    version: 2.1.330
+  provider: anthropic
+  credential: CRED-agent-1
+  credential_expires_at: not reported
+  model_requested: claude-haiku-5-5
+  model_reported: claude-haiku-5-5
+  parameters:
+    max_turns: 1
+    allowed_tools:
+    - Read
+    - Edit
+    - Write
+    - Glob
+    - Grep
+    restricted: true
+    permission_prompts: none
+  usage:
+    billing: subscription
+    source: reported by Claude Code in the job
+    models:
+      claude-haiku-5-5:
+        input: 2
+        output: 89
+        cache_creation: 0
+        cache_read: 6028
+    tokens:
+      input: 2
+      output: 89
+      cache_creation: 0
+      cache_read: 6028
+    estimated_cost_usd: 0.00010498
+    billed_cost_usd: null
+    turns: 2
+  report: ok
+  terminal_reason: max_turns
+  session: b077c9cf-384d-4a7c-a4bb-30d9e38353c3
+  platform_run:
+    id: '46146637844'
+    url: https://github.com/Mazen-Khamis/factory-stage-a-agent/actions/runs/46146637844
+package: none
+implementation_commit: none
