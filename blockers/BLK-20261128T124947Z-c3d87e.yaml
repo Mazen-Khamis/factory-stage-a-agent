@@ -1,0 +1,13 @@
+schema: factory/blocker/1
+id: BLK-20261128T124947Z-c3d87e
+created: '2026-11-28T12:49:47Z'
+by: factory
+reason:
+  code: agent_error
+  text: The agent ended with an error.
+affects:
+  task: TASK-0003
+  run: RUN-20261128T124846Z-b7f660
+event:
+  kind: run_ended
+  ref: RUN-20261128T124846Z-b7f660
