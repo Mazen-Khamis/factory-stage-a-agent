@@ -1,0 +1,18 @@
+schema: factory/approval/1
+id: APR-20261128T120252Z-a3a076
+created: '2026-11-28T12:02:52Z'
+by: owner@role-human
+covers:
+- kind: frame
+  ref: factory-stage-a-agent
+  state: sha256:ae673b9df9b10f10602fa0253cfb7735fcb5661340ff32735b15af704864c4d6
+- kind: requirement
+  ref: REQ-0001
+  state: sha256:a7e616cc6f8813724da4cfee97e519b6e637566edac750a502b834fe3144b9e4
+- kind: task
+  ref: TASK-0003
+  state: sha256:fd27d3cb8b3734fb8425b51e68da62dc9a638c0edd76f7e036a68ded85c545a4
+- kind: tests
+  ref: TASK-0003
+  state: sha256:1601190b2e795a2fe117c01884846afd4873d09b38102ddf402e96b1eb8259ed
+note: Approval for the integration tests.
