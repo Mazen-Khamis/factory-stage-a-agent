@@ -1,0 +1,13 @@
+schema: factory/blocker/1
+id: BLK-20261128T124437Z-e2992a
+created: '2026-11-28T12:44:37Z'
+by: factory
+reason:
+  code: start_failed
+  text: The platform refused to start the run.
+affects:
+  task: TASK-0001
+  run: RUN-20261128T124421Z-f3ebb7
+event:
+  kind: start_refused
+  ref: RUN-20261128T124421Z-f3ebb7
