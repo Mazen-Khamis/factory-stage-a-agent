@@ -1,0 +1,7 @@
+schema: factory/decision/1
+id: DEC-20261128T130332Z-35086e
+created: '2026-11-28T13:03:32Z'
+by: owner@role-human
+blocker: BLK-20261128T130108Z-eac55a
+decision: retry
+reason: New approval of TASK-0002 for the trial CT-08
