@@ -1,0 +1,42 @@
+schema: factory/run/1
+id: RUN-20261128T130410Z-08c6ba
+created: '2026-11-28T13:06:36Z'
+by: factory
+work_order: WO-20261128T130410Z-6410e5
+started: '2026-11-28T13:04:32Z'
+ended: '2026-11-28T13:06:08Z'
+outcome: interrupted
+reason:
+  code: time_limit
+  text: The run ended at its time limit of 1 minutes.
+provenance:
+  adapter:
+    name: claude-code
+    version: '1'
+  agent:
+    name: Claude Code
+    version: 2.1.330
+  provider: anthropic
+  credential: CRED-agent-1
+  credential_expires_at: not reported
+  model_requested: claude-haiku-5-5
+  model_reported: not reported
+  parameters:
+    max_turns: 200
+    allowed_tools:
+    - Read
+    - Edit
+    - Write
+    - Glob
+    - Grep
+    restricted: true
+    permission_prompts: none
+  usage: not reported
+  report: ok
+  terminal_reason: not reported
+  session: not reported
+  platform_run:
+    id: '46147776943'
+    url: https://github.com/Mazen-Khamis/factory-stage-a-agent/actions/runs/46147776943
+package: none
+implementation_commit: none
