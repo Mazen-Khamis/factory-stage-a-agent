@@ -1,0 +1,32 @@
+schema: factory/run/1
+id: RUN-20261128T124421Z-f3ebb7
+created: '2026-11-28T12:44:34Z'
+by: factory
+work_order: WO-20261128T124421Z-06322f
+started: not started
+ended: '2026-11-28T12:44:34Z'
+outcome: failed
+reason:
+  code: start_failed
+  text: The platform refused to start the run.
+provenance:
+  adapter:
+    name: claude-code
+    version: '1'
+  agent:
+    name: Claude Code
+    version: not reported
+  provider: not reported
+  credential: CRED-agent-1
+  credential_expires_at: not reported
+  model_requested: claude-haiku-5-5
+  model_reported: not reported
+  parameters:
+    max_turns: 10
+  usage: not reported
+  report: missing
+  terminal_reason: not reported
+  session: not reported
+  platform_run: not reported
+package: none
+implementation_commit: none
