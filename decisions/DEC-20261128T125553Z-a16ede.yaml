@@ -1,0 +1,7 @@
+schema: factory/decision/1
+id: DEC-20261128T125553Z-a16ede
+created: '2026-11-28T12:55:53Z'
+by: owner@role-human
+blocker: BLK-20261128T125459Z-3e8939
+decision: retry
+reason: Next trial of WP11
