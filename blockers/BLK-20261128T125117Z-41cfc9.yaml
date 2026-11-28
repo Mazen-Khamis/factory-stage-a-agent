@@ -1,0 +1,13 @@
+schema: factory/blocker/1
+id: BLK-20261128T125117Z-41cfc9
+created: '2026-11-28T12:51:17Z'
+by: factory
+reason:
+  code: turn_limit
+  text: The run ended at its turn limit of 1 turns.
+affects:
+  task: TASK-0004
+  run: RUN-20261128T125013Z-1cc3a4
+event:
+  kind: run_ended
+  ref: RUN-20261128T125013Z-1cc3a4
