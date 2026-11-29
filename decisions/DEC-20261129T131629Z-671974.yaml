@@ -1,0 +1,7 @@
+schema: factory/decision/1
+id: DEC-20261129T131629Z-671974
+created: '2026-11-29T13:16:29Z'
+by: owner@role-human
+blocker: BLK-20261128T130644Z-94cd2a
+decision: abandon
+reason: test of work package 11 (time limit of 1 minute)
