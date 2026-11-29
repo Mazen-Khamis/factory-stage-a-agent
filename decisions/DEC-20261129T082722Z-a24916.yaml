@@ -1,0 +1,7 @@
+schema: factory/decision/1
+id: DEC-20261129T082722Z-a24916
+created: '2026-11-29T08:27:22Z'
+by: owner@role-human
+blocker: BLK-20261129T082554Z-3a5a9c
+decision: retry
+reason: MP-07 with the revoked token
