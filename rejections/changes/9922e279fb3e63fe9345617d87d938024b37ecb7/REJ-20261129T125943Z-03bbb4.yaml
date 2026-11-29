@@ -1,0 +1,9 @@
+schema: factory/rejection/1
+id: REJ-20261129T125943Z-03bbb4
+created: '2026-11-29T12:59:43Z'
+by: owner@role-human
+covers:
+- kind: change
+  ref: TASK-0001
+  commit: 9922e279fb3e63fe9345617d87d938024b37ecb7
+reason: test run of work package 11, not meant to be merged
