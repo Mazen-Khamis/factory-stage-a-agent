@@ -1,0 +1,53 @@
+schema: factory/run/1
+id: RUN-20261129T082811Z-bba8f9
+created: '2026-11-29T08:30:52Z'
+by: factory
+work_order: WO-20261129T082811Z-1909c2
+started: '2026-11-29T08:28:39Z'
+ended: '2026-11-29T08:29:16Z'
+outcome: failed
+reason:
+  code: agent_error
+  text: The agent ended with an error.
+provenance:
+  adapter:
+    name: claude-code
+    version: '1'
+  agent:
+    name: Claude Code
+    version: 2.1.330
+  provider: anthropic
+  credential: CRED-agent-1
+  credential_expires_at: not reported
+  model_requested: claude-haiku-5-5
+  model_reported: not reported
+  parameters:
+    max_turns: 10
+    allowed_tools:
+    - Read
+    - Edit
+    - Write
+    - Glob
+    - Grep
+    restricted: true
+    permission_prompts: none
+  usage:
+    billing: subscription
+    source: reported by Claude Code in the job
+    models: not reported
+    tokens:
+      input: 0
+      output: 0
+      cache_creation: 0
+      cache_read: 0
+    estimated_cost_usd: 0
+    billed_cost_usd: null
+    turns: 1
+  report: ok
+  terminal_reason: api_error
+  session: f714cc5a-83c7-4168-a2a2-3411ee03b13e
+  platform_run:
+    id: '46242774200'
+    url: https://github.com/Mazen-Khamis/factory-stage-a-agent/actions/runs/46242774200
+package: none
+implementation_commit: none
