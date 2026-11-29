@@ -3,3 +3,7 @@
 
 def hello() -> str:
     return "Hello from the agent project"
+
+
+def farewell() -> str:
+    return "Goodbye from the agent project"
