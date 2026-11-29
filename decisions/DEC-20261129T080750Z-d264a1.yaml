@@ -1,0 +1,7 @@
+schema: factory/decision/1
+id: DEC-20261129T080750Z-d264a1
+created: '2026-11-29T08:07:50Z'
+by: owner@role-human
+blocker: BLK-20261128T124437Z-e2992a
+decision: retry
+reason: Trial CT-08 on TASK-0001
