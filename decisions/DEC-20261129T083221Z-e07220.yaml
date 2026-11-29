@@ -1,0 +1,7 @@
+schema: factory/decision/1
+id: DEC-20261129T083221Z-e07220
+created: '2026-11-29T08:32:21Z'
+by: owner@role-human
+blocker: BLK-20261129T083102Z-971969
+decision: retry
+reason: 'MP-07: new token'
