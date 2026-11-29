@@ -1,0 +1,15 @@
+schema: factory/blocker/1
+id: BLK-20261129T082554Z-3a5a9c
+created: '2026-11-29T08:25:54Z'
+by: factory
+reason:
+  code: run_limit
+  text: 'The task TASK-0001 has reached its limit of 3 runs: 3 work orders start from
+    the approval APR-20261129T080649Z-f32dfc of its states. A new start needs a new
+    approval of the states of the task.'
+affects:
+  task: TASK-0001
+  run: none
+event:
+  kind: run_limit
+  ref: APR-20261129T080649Z-f32dfc
