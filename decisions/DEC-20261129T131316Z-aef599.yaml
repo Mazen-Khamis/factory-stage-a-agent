@@ -1,0 +1,7 @@
+schema: factory/decision/1
+id: DEC-20261129T131316Z-aef599
+created: '2026-11-29T13:13:16Z'
+by: owner@role-human
+blocker: BLK-20261128T124947Z-c3d87e
+decision: abandon
+reason: test of work package 11 (agent error)
